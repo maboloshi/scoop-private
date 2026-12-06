@@ -1,5 +1,5 @@
 {
-    "version": "5.4.1.0",
+    "version": "5.5.0.0",
     "description": "A unlimited speed multifunctional remote control software",
     "homepage": "https://www.todesk.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://update.todesk.com/irrigation/ToDesk_Setup_5.4.1.0_x64.exe#/dl.7z",
-            "hash": "274a40ab3c0f0925f32ceea2686c2964cf8d2664edf0687331bc89dc888b551d",
+            "url": "https://update.todesk.com/irrigation/ToDesk_Setup_5.5.0.0_x64.exe#/dl.7z",
+            "hash": "e54f152de1bc466a6ae3569601c3f5f4543de4c3956a6899c7860be9fe540342",
             "installer": {
                 "script": "Expand-7ZipArchive \"$dir\\app64.7z\" \"$dir\" -Removal"
             }
