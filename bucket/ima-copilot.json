@@ -63,11 +63,9 @@
             "$prefix = 'https://raw.githubusercontent.com/SpecterShell/Dumplings/main/Tasks/Tencent.ima-copilot'",
             "$stateYamlUrl = $prefix + '/State.yaml'",
             "$stateContent = (Invoke-WebRequest -Uri $stateYamlUrl -UseBasicParsing).Content",
-            "$logFileUrl = \"$prefix/$stateContent\"",
-            "$logContent = Invoke-RestMethod -Uri $logFileUrl -UseBasicParsing",
-            "Write-Output $logContent"
+            "Write-Output $stateContent"
         ],
-        "regex": "Version:\\s*(?<version>\\S+)[\\s\\S]+?InstallerUrl:\\s*\\S+/(?<name>[^/\\s]+)"
+        "regex": "Version:\\s*(?<version>\\S+)[\\s\\S]+?InstallerUrls:\\s*-\\s*\\S+/(?<name>[^/\\s]+)"
     },
     "autoupdate": {
         "url": "https://app-dl.ima.qq.com/win_channel/$matchName#/dl.7z",
