@@ -62,7 +62,7 @@
         "script": [
             "$prefix = 'https://raw.githubusercontent.com/SpecterShell/Dumplings/main/Tasks/Tencent.ima-copilot'",
             "$stateYamlUrl = $prefix + '/State.yaml'",
-            "$stateContent = (Invoke-WebRequest -Uri $stateYamlUrl -UseBasicParsing).Content",
+            "$stateContent = ''; for ($i = 0; $i -lt 3 -and -not $stateContent; $i++) { try { $stateContent = (Invoke-WebRequest -Uri $stateYamlUrl -UseBasicParsing -ErrorAction Stop).Content } catch { Start-Sleep -Seconds 2 } }",
             "Write-Output $stateContent"
         ],
         "regex": "Version:\\s*(?<version>\\S+)[\\s\\S]+?InstallerUrls:\\s*-\\s*\\S+/(?<name>[^/\\s]+)"
